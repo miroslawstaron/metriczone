@@ -1,5 +1,14 @@
 [
  {
+  "title": "Can we teach LLMs to use design patterns? A case of Singleton",
+  "link": "https://metrics.blogg.gu.se/?p=1061",
+  "date": "2026-12-03",
+  "cats": [
+   "software engineering"
+  ],
+  "summary": "LLMs are good at writing code that works. Give them a task and they will produce a function that passes the tests, most of the time. But software engineering is more than passing tests. It is also about design, about structure and about using the shared…"
+ },
+ {
   "title": "If the pull request goes away, where does the review go?",
   "link": "https://metrics.blogg.gu.se/?p=1067",
   "date": "2026-11-26",
