@@ -1,5 +1,14 @@
 [
  {
+  "title": "When should a coding agent stop and ask?",
+  "link": "https://metrics.blogg.gu.se/?p=1070",
+  "date": "2026-12-10",
+  "cats": [
+   "software engineering"
+  ],
+  "summary": "Imagine asking a coding agent to add a feature. When you get back, it has picked a new library, built the feature around it, and written tests that assume the library is there. Even if the work looks good, after a while you notice that the library brings in a…"
+ },
+ {
   "title": "Can we teach LLMs to use design patterns? A case of Singleton",
   "link": "https://metrics.blogg.gu.se/?p=1061",
   "date": "2026-12-03",
